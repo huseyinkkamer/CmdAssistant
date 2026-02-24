@@ -1,0 +1,4365 @@
+[
+  {
+    "id": 1,
+    "command": "dir",
+    "syntax": "dir [drive:][path][filename] [/a[[:]attributes]] [/b] [/c] [/d] [/l] [/n] [/o[[:]sortorder]] [/p] [/q] [/r] [/s] [/t[[:]timefield]] [/w] [/x] [/4]",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Bir dizindeki dosya ve alt dizinlerin listesini görüntüler",
+      "en": "Displays a list of files and subdirectories in a directory"
+    },
+    "examples": [
+      "dir",
+      "dir /w",
+      "dir *.txt",
+      "dir /s /b"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya listele",
+        "klasör içeriği",
+        "dizin",
+        "liste"
+      ],
+      "en": [
+        "list files",
+        "folder contents",
+        "directory",
+        "list"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "command": "cd",
+    "syntax": "cd [/d] [drive:][path]",
+    "category": {
+      "tr": "Dizin İşlemleri",
+      "en": "Directory Operations"
+    },
+    "description": {
+      "tr": "Geçerli dizini değiştirir veya görüntüler",
+      "en": "Changes or displays the current directory"
+    },
+    "examples": [
+      "cd C:\\Windows",
+      "cd ..",
+      "cd /d D:\\Projects"
+    ],
+    "keywords": {
+      "tr": [
+        "dizin değiştir",
+        "klasör aç",
+        "yol değiştir",
+        "navigate"
+      ],
+      "en": [
+        "change directory",
+        "open folder",
+        "navigate",
+        "move"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "command": "mkdir",
+    "syntax": "mkdir [drive:]path",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Yeni bir dizin veya klasör oluşturur",
+      "en": "Creates a new directory or folder"
+    },
+    "examples": [
+      "mkdir NewFolder",
+      "mkdir C:\\Projects\\MyProject"
+    ],
+    "keywords": {
+      "tr": [
+        "klasör oluştur",
+        "dizin yarat",
+        "yeni klasör",
+        "make directory"
+      ],
+      "en": [
+        "create folder",
+        "make directory",
+        "new folder",
+        "mkdir"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "command": "rmdir",
+    "syntax": "rmdir [/s] [/q] [drive:]path",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Bir dizini siler",
+      "en": "Removes a directory"
+    },
+    "examples": [
+      "rmdir OldFolder",
+      "rmdir /s /q TempFolder"
+    ],
+    "keywords": {
+      "tr": [
+        "klasör sil",
+        "dizin kaldır",
+        "remove directory"
+      ],
+      "en": [
+        "delete folder",
+        "remove directory",
+        "rmdir"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "command": "copy",
+    "syntax": "copy [/d] [/v] [/n] [/y | /-y] [/z] [/a | /b] source [/a | /b] [+ source [/a | /b] [+ ...]] [destination [/a | /b]]",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Bir veya daha fazla dosyayı başka bir konuma kopyalar",
+      "en": "Copies one or more files to another location"
+    },
+    "examples": [
+      "copy file.txt D:\\Backup\\",
+      "copy *.txt C:\\Documents\\"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya kopyala",
+        "kopyalama",
+        "yedekle"
+      ],
+      "en": [
+        "copy file",
+        "duplicate",
+        "backup"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "command": "move",
+    "syntax": "move [/y | /-y] [drive:][path]filename1[,...] destination",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Dosyaları bir dizinden diğerine taşır",
+      "en": "Moves files from one directory to another"
+    },
+    "examples": [
+      "move file.txt D:\\Documents\\",
+      "move *.log C:\\Logs\\"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya taşı",
+        "yer değiştir",
+        "transfer"
+      ],
+      "en": [
+        "move file",
+        "relocate",
+        "transfer"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "command": "del",
+    "syntax": "del [/p] [/f] [/s] [/q] [/a[[:]attributes]] names",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Bir veya daha fazla dosyayı siler",
+      "en": "Deletes one or more files"
+    },
+    "examples": [
+      "del file.txt",
+      "del *.tmp /s",
+      "del /f /q unwanted.dat"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya sil",
+        "kaldır",
+        "temizle",
+        "delete"
+      ],
+      "en": [
+        "delete file",
+        "remove",
+        "erase",
+        "del"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "command": "ren",
+    "syntax": "ren [drive:][path]filename1 filename2",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Bir dosya veya dosya kümesini yeniden adlandırır",
+      "en": "Renames a file or files"
+    },
+    "examples": [
+      "ren oldname.txt newname.txt",
+      "ren *.txt *.bak"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya adı değiştir",
+        "yeniden adlandır",
+        "rename"
+      ],
+      "en": [
+        "rename file",
+        "change name",
+        "ren"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "command": "type",
+    "syntax": "type [drive:][path]filename",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Bir metin dosyasının içeriğini görüntüler",
+      "en": "Displays the contents of a text file"
+    },
+    "examples": [
+      "type readme.txt",
+      "type log.txt | more"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya oku",
+        "içerik göster",
+        "metin görüntüle"
+      ],
+      "en": [
+        "read file",
+        "show content",
+        "display text"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "command": "cls",
+    "syntax": "cls",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Komut ekranını temizler",
+      "en": "Clears the command screen"
+    },
+    "examples": [
+      "cls"
+    ],
+    "keywords": {
+      "tr": [
+        "ekran temizle",
+        "clear",
+        "konsol temizle"
+      ],
+      "en": [
+        "clear screen",
+        "clean",
+        "console clear"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "command": "ipconfig",
+    "syntax": "ipconfig [/all] [/release [adapter]] [/renew [adapter]] [/flushdns] [/displaydns]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "TCP/IP ağ yapılandırma değerlerini görüntüler",
+      "en": "Displays TCP/IP network configuration values"
+    },
+    "examples": [
+      "ipconfig",
+      "ipconfig /all",
+      "ipconfig /flushdns"
+    ],
+    "keywords": {
+      "tr": [
+        "ip adres",
+        "ağ bilgisi",
+        "dns temizle",
+        "network"
+      ],
+      "en": [
+        "ip address",
+        "network info",
+        "flush dns",
+        "ipconfig"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "command": "ping",
+    "syntax": "ping [-t] [-a] [-n count] [-l size] target",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Bir ana bilgisayara veya IP adresine ICMP echo istekleri gönderir",
+      "en": "Sends ICMP echo requests to a host or IP address"
+    },
+    "examples": [
+      "ping google.com",
+      "ping 8.8.8.8",
+      "ping -t localhost"
+    ],
+    "keywords": {
+      "tr": [
+        "bağlantı test",
+        "internet test",
+        "ping at",
+        "erişim kontrol"
+      ],
+      "en": [
+        "test connection",
+        "check connectivity",
+        "ping",
+        "network test"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "command": "tracert",
+    "syntax": "tracert [-d] [-h maximum_hops] [-w timeout] target_name",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Bir hedefe giden yolu izler ve her atlamayı gösterir",
+      "en": "Traces the route to a destination and shows each hop"
+    },
+    "examples": [
+      "tracert google.com",
+      "tracert 8.8.8.8"
+    ],
+    "keywords": {
+      "tr": [
+        "yol izle",
+        "route trace",
+        "ağ yolu",
+        "hop"
+      ],
+      "en": [
+        "trace route",
+        "network path",
+        "traceroute",
+        "hop"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "command": "netstat",
+    "syntax": "netstat [-a] [-b] [-e] [-n] [-o] [-p protocol] [-r] [-s]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Aktif ağ bağlantılarını ve dinleme portlarını görüntüler",
+      "en": "Displays active network connections and listening ports"
+    },
+    "examples": [
+      "netstat -an",
+      "netstat -b",
+      "netstat -o"
+    ],
+    "keywords": {
+      "tr": [
+        "port görüntüle",
+        "bağlantı listele",
+        "network status",
+        "açık portlar"
+      ],
+      "en": [
+        "show ports",
+        "list connections",
+        "network status",
+        "open ports"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "command": "tasklist",
+    "syntax": "tasklist [/s computer] [/u domain\\user [/p password]] [/fo format] [/nh] [/fi filter]",
+    "category": {
+      "tr": "Süreç Yönetimi",
+      "en": "Process Management"
+    },
+    "description": {
+      "tr": "Çalışan tüm işlemleri listeler",
+      "en": "Lists all running processes"
+    },
+    "examples": [
+      "tasklist",
+      "tasklist /fi \"imagename eq chrome.exe\"",
+      "tasklist /v"
+    ],
+    "keywords": {
+      "tr": [
+        "işlem listesi",
+        "process list",
+        "çalışan programlar",
+        "görev"
+      ],
+      "en": [
+        "process list",
+        "running programs",
+        "task list",
+        "processes"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "command": "taskkill",
+    "syntax": "taskkill [/s computer] [/u domain\\user [/p password]] [/fi filter] [/pid processid | /im imagename] [/f] [/t]",
+    "category": {
+      "tr": "Süreç Yönetimi",
+      "en": "Process Management"
+    },
+    "description": {
+      "tr": "Bir veya daha fazla işlemi sonlandırır",
+      "en": "Terminates one or more processes"
+    },
+    "examples": [
+      "taskkill /im notepad.exe",
+      "taskkill /pid 1234 /f",
+      "taskkill /f /im chrome.exe"
+    ],
+    "keywords": {
+      "tr": [
+        "işlem sonlandır",
+        "program kapat",
+        "kill process",
+        "zorla kapat"
+      ],
+      "en": [
+        "kill process",
+        "terminate",
+        "end task",
+        "force close"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "command": "shutdown",
+    "syntax": "shutdown [/s | /r | /h] [/t xxx] [/c \"comment\"] [/f]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Bilgisayarı kapatır, yeniden başlatır veya uyku moduna alır",
+      "en": "Shuts down, restarts, or puts the computer to sleep"
+    },
+    "examples": [
+      "shutdown /s /t 0",
+      "shutdown /r /t 60",
+      "shutdown /a"
+    ],
+    "keywords": {
+      "tr": [
+        "bilgisayar kapat",
+        "yeniden başlat",
+        "restart",
+        "shutdown"
+      ],
+      "en": [
+        "shut down",
+        "restart",
+        "reboot",
+        "power off"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "command": "systeminfo",
+    "syntax": "systeminfo [/s computer [/u domain\\user [/p password]]] [/fo format] [/nh]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Bilgisayar hakkında detaylı yapılandırma bilgilerini görüntüler",
+      "en": "Displays detailed configuration information about the computer"
+    },
+    "examples": [
+      "systeminfo",
+      "systeminfo | findstr /i \"memory\""
+    ],
+    "keywords": {
+      "tr": [
+        "sistem bilgisi",
+        "donanım bilgisi",
+        "pc info",
+        "özellikleri"
+      ],
+      "en": [
+        "system info",
+        "hardware info",
+        "pc specs",
+        "computer details"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "command": "chkdsk",
+    "syntax": "chkdsk [volume:] [/f] [/v] [/r] [/x] [/b]",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Bir diski kontrol eder ve durumu hakkında rapor görüntüler",
+      "en": "Checks a disk and displays a status report"
+    },
+    "examples": [
+      "chkdsk C:",
+      "chkdsk D: /f",
+      "chkdsk /r"
+    ],
+    "keywords": {
+      "tr": [
+        "disk kontrol",
+        "hata tarama",
+        "disk onarım",
+        "check disk"
+      ],
+      "en": [
+        "disk check",
+        "scan errors",
+        "repair disk",
+        "chkdsk"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "command": "format",
+    "syntax": "format volume [/fs:file-system] [/v:label] [/q] [/a:size]",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Bir diski Windows tarafından kullanılmak üzere biçimlendirir",
+      "en": "Formats a disk for use by Windows"
+    },
+    "examples": [
+      "format E: /fs:NTFS /q",
+      "format D: /v:MyDisk"
+    ],
+    "keywords": {
+      "tr": [
+        "disk formatla",
+        "sil",
+        "temizle",
+        "biçimlendir"
+      ],
+      "en": [
+        "format disk",
+        "erase",
+        "clean",
+        "initialize"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "command": "diskpart",
+    "syntax": "diskpart",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Disk bölümü yönetim aracını başlatır",
+      "en": "Starts the disk partition management tool"
+    },
+    "examples": [
+      "diskpart"
+    ],
+    "keywords": {
+      "tr": [
+        "disk bölümü",
+        "partition",
+        "disk yönetimi"
+      ],
+      "en": [
+        "disk partition",
+        "volume",
+        "disk management"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "command": "attrib",
+    "syntax": "attrib [+r | -r] [+a | -a] [+s | -s] [+h | -h] [drive:][path][filename]",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Dosya özniteliklerini görüntüler veya değiştirir",
+      "en": "Displays or changes file attributes"
+    },
+    "examples": [
+      "attrib +h secret.txt",
+      "attrib -r *.* /s",
+      "attrib +s +h folder"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya öznitelik",
+        "gizli dosya",
+        "salt okunur",
+        "attribute"
+      ],
+      "en": [
+        "file attribute",
+        "hidden",
+        "read-only",
+        "attrib"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "command": "sfc",
+    "syntax": "sfc /scannow | /verifyonly | /scanfile=<file> | /verifyfile=<file>",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Sistem dosyalarını tarar ve onarır",
+      "en": "Scans and repairs system files"
+    },
+    "examples": [
+      "sfc /scannow",
+      "sfc /verifyonly"
+    ],
+    "keywords": {
+      "tr": [
+        "sistem dosya onarım",
+        "windows onarım",
+        "corrupt fix",
+        "tarama"
+      ],
+      "en": [
+        "system file repair",
+        "windows repair",
+        "corrupt fix",
+        "scan"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "command": "dism",
+    "syntax": "dism /online /cleanup-image /restorehealth",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Windows görüntüsünü yönetir ve onarır",
+      "en": "Manages and repairs Windows image"
+    },
+    "examples": [
+      "dism /online /cleanup-image /restorehealth",
+      "dism /online /cleanup-image /scanhealth"
+    ],
+    "keywords": {
+      "tr": [
+        "windows onarım",
+        "görüntü onarım",
+        "sistem düzelt"
+      ],
+      "en": [
+        "windows repair",
+        "image repair",
+        "fix system"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "command": "powercfg",
+    "syntax": "powercfg [/list] [/query] [/change] [/hibernate on|off] [/battery]",
+    "category": {
+      "tr": "Güç Yönetimi",
+      "en": "Power Management"
+    },
+    "description": {
+      "tr": "Güç ayarlarını yapılandırır ve görüntüler",
+      "en": "Configures and displays power settings"
+    },
+    "examples": [
+      "powercfg /list",
+      "powercfg /batteryreport",
+      "powercfg /hibernate off"
+    ],
+    "keywords": {
+      "tr": [
+        "güç ayarları",
+        "pil raporu",
+        "uyku modu",
+        "hibernate"
+      ],
+      "en": [
+        "power settings",
+        "battery report",
+        "sleep mode",
+        "hibernate"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "command": "wmic",
+    "syntax": "wmic [alias] [where clause] [verb clause]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "WMI bilgilerini komut satırından görüntüler",
+      "en": "Displays WMI information from the command line"
+    },
+    "examples": [
+      "wmic cpu get name",
+      "wmic diskdrive get size",
+      "wmic bios get serialnumber"
+    ],
+    "keywords": {
+      "tr": [
+        "donanım bilgi",
+        "wmi",
+        "sistem sorgu",
+        "cpu ram"
+      ],
+      "en": [
+        "hardware info",
+        "wmi",
+        "system query",
+        "cpu ram"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "command": "net user",
+    "syntax": "net user [username [password | *] [options]] [/domain]",
+    "category": {
+      "tr": "Kullanıcı Yönetimi",
+      "en": "User Management"
+    },
+    "description": {
+      "tr": "Kullanıcı hesaplarını oluşturur ve değiştirir",
+      "en": "Creates and modifies user accounts"
+    },
+    "examples": [
+      "net user",
+      "net user username password /add",
+      "net user username /delete"
+    ],
+    "keywords": {
+      "tr": [
+        "kullanıcı ekle",
+        "hesap oluştur",
+        "şifre değiştir",
+        "user"
+      ],
+      "en": [
+        "add user",
+        "create account",
+        "change password",
+        "user"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "command": "net start",
+    "syntax": "net start [service]",
+    "category": {
+      "tr": "Servis Yönetimi",
+      "en": "Service Management"
+    },
+    "description": {
+      "tr": "Bir Windows hizmetini başlatır",
+      "en": "Starts a Windows service"
+    },
+    "examples": [
+      "net start",
+      "net start Spooler",
+      "net start \"Windows Update\""
+    ],
+    "keywords": {
+      "tr": [
+        "servis başlat",
+        "hizmet aç",
+        "service start"
+      ],
+      "en": [
+        "start service",
+        "service start",
+        "run service"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "command": "net stop",
+    "syntax": "net stop [service]",
+    "category": {
+      "tr": "Servis Yönetimi",
+      "en": "Service Management"
+    },
+    "description": {
+      "tr": "Bir Windows hizmetini durdurur",
+      "en": "Stops a Windows service"
+    },
+    "examples": [
+      "net stop Spooler",
+      "net stop \"Windows Update\""
+    ],
+    "keywords": {
+      "tr": [
+        "servis durdur",
+        "hizmet kapat",
+        "service stop"
+      ],
+      "en": [
+        "stop service",
+        "service stop",
+        "halt service"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "command": "reg query",
+    "syntax": "reg query KeyName [/v ValueName | /ve] [/s]",
+    "category": {
+      "tr": "Registry",
+      "en": "Registry"
+    },
+    "description": {
+      "tr": "Kayıt defteri değerlerini sorgular",
+      "en": "Queries registry values"
+    },
+    "examples": [
+      "reg query HKLM\\Software",
+      "reg query \"HKCU\\Control Panel\" /s"
+    ],
+    "keywords": {
+      "tr": [
+        "kayıt defteri",
+        "registry oku",
+        "regedit"
+      ],
+      "en": [
+        "registry",
+        "query registry",
+        "regedit"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "command": "echo",
+    "syntax": "echo [message]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Mesajları görüntüler veya komut yankısını açar/kapatır",
+      "en": "Displays messages or turns command echoing on or off"
+    },
+    "examples": [
+      "echo Hello World",
+      "echo %date%",
+      "echo off"
+    ],
+    "keywords": {
+      "tr": [
+        "yazdır",
+        "mesaj göster",
+        "print",
+        "output"
+      ],
+      "en": [
+        "print",
+        "display message",
+        "output",
+        "show"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "command": "set",
+    "syntax": "set [variable=[string]]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Ortam değişkenlerini görüntüler veya ayarlar",
+      "en": "Displays or sets environment variables"
+    },
+    "examples": [
+      "set",
+      "set PATH",
+      "set MYVAR=HelloWorld"
+    ],
+    "keywords": {
+      "tr": [
+        "değişken",
+        "environment",
+        "ortam değişkeni",
+        "variable"
+      ],
+      "en": [
+        "variable",
+        "environment",
+        "env variable",
+        "set"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "command": "find",
+    "syntax": "find [/v] [/c] [/n] [/i] \"string\" [filename]",
+    "category": {
+      "tr": "Arama",
+      "en": "Search"
+    },
+    "description": {
+      "tr": "Dosyalarda metin dizesi arar",
+      "en": "Searches for a text string in files"
+    },
+    "examples": [
+      "find \"error\" log.txt",
+      "dir | find \".txt\"",
+      "find /i \"warning\" *.log"
+    ],
+    "keywords": {
+      "tr": [
+        "metin ara",
+        "dosyada bul",
+        "string search",
+        "grep"
+      ],
+      "en": [
+        "search text",
+        "find in file",
+        "string search",
+        "grep"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "command": "findstr",
+    "syntax": "findstr [/b] [/e] [/l] [/r] [/s] [/i] [/x] [/v] [/n] [/m] [/o] [/p] strings [[drive:][path]filename[ ...]]",
+    "category": {
+      "tr": "Arama",
+      "en": "Search"
+    },
+    "description": {
+      "tr": "Dosyalarda dizeler arar (gelişmiş)",
+      "en": "Searches for strings in files (advanced)"
+    },
+    "examples": [
+      "findstr /i \"error\" *.log",
+      "findstr /s /i \"password\" *.*"
+    ],
+    "keywords": {
+      "tr": [
+        "gelişmiş arama",
+        "regex arama",
+        "çoklu dosya ara"
+      ],
+      "en": [
+        "advanced search",
+        "regex search",
+        "search multiple files"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "command": "xcopy",
+    "syntax": "xcopy source [destination] [/w] [/p] [/c] [/v] [/q] [/f] [/l] [/d] [/e] [/s]",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Dosyaları ve dizin ağaçlarını kopyalar (gelişmiş)",
+      "en": "Copies files and directory trees (advanced)"
+    },
+    "examples": [
+      "xcopy C:\\Folder D:\\Backup\\ /e /i",
+      "xcopy *.doc D:\\Docs\\ /s /y"
+    ],
+    "keywords": {
+      "tr": [
+        "gelişmiş kopyalama",
+        "klasör kopyala",
+        "backup",
+        "yedekleme"
+      ],
+      "en": [
+        "advanced copy",
+        "copy folder",
+        "backup",
+        "xcopy"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "command": "robocopy",
+    "syntax": "robocopy source destination [file] [options]",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Güçlü dosya ve dizin kopyalama aracı",
+      "en": "Robust file and directory copy utility"
+    },
+    "examples": [
+      "robocopy C:\\Source D:\\Dest /e",
+      "robocopy . E:\\Backup /mir"
+    ],
+    "keywords": {
+      "tr": [
+        "sağlam kopyalama",
+        "mirror",
+        "senkronizasyon",
+        "backup"
+      ],
+      "en": [
+        "robust copy",
+        "mirror",
+        "sync",
+        "backup"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "command": "title",
+    "syntax": "title [string]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Komut istemi penceresinin başlığını ayarlar",
+      "en": "Sets the command prompt window title"
+    },
+    "examples": [
+      "title My CMD Window",
+      "title Database Backup"
+    ],
+    "keywords": {
+      "tr": [
+        "başlık",
+        "pencere adı",
+        "title set"
+      ],
+      "en": [
+        "title",
+        "window name",
+        "set title"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "command": "color",
+    "syntax": "color [attr]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Konsol ön plan ve arka plan renklerini ayarlar",
+      "en": "Sets console foreground and background colors"
+    },
+    "examples": [
+      "color 0a",
+      "color 1f",
+      "color"
+    ],
+    "keywords": {
+      "tr": [
+        "renk değiştir",
+        "konsol renk",
+        "tema",
+        "color"
+      ],
+      "en": [
+        "change color",
+        "console color",
+        "theme",
+        "color"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "command": "date",
+    "syntax": "date [/t | date]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Sistem tarihini görüntüler veya ayarlar",
+      "en": "Displays or sets the system date"
+    },
+    "examples": [
+      "date /t",
+      "date"
+    ],
+    "keywords": {
+      "tr": [
+        "tarih",
+        "tarihi göster",
+        "date",
+        "güncel tarih"
+      ],
+      "en": [
+        "date",
+        "show date",
+        "current date",
+        "system date"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "command": "time",
+    "syntax": "time [/t | time]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Sistem saatini görüntüler veya ayarlar",
+      "en": "Displays or sets the system time"
+    },
+    "examples": [
+      "time /t",
+      "time"
+    ],
+    "keywords": {
+      "tr": [
+        "saat",
+        "zamanı göster",
+        "time",
+        "güncel saat"
+      ],
+      "en": [
+        "time",
+        "show time",
+        "current time",
+        "system time"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "command": "hostname",
+    "syntax": "hostname",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Bilgisayarın ana bilgisayar adını görüntüler",
+      "en": "Displays the computer's hostname"
+    },
+    "examples": [
+      "hostname"
+    ],
+    "keywords": {
+      "tr": [
+        "bilgisayar adı",
+        "host adı",
+        "pc name"
+      ],
+      "en": [
+        "computer name",
+        "hostname",
+        "pc name"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "command": "whoami",
+    "syntax": "whoami [/upn | /fqdn | /logonid | /user | /groups | /priv]",
+    "category": {
+      "tr": "Kullanıcı Yönetimi",
+      "en": "User Management"
+    },
+    "description": {
+      "tr": "Geçerli kullanıcı bilgilerini görüntüler",
+      "en": "Displays current user information"
+    },
+    "examples": [
+      "whoami",
+      "whoami /user",
+      "whoami /groups"
+    ],
+    "keywords": {
+      "tr": [
+        "kullanıcı adı",
+        "kim",
+        "user info",
+        "current user"
+      ],
+      "en": [
+        "username",
+        "who am i",
+        "user info",
+        "current user"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "command": "ver",
+    "syntax": "ver",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Windows sürüm numarasını görüntüler",
+      "en": "Displays the Windows version number"
+    },
+    "examples": [
+      "ver"
+    ],
+    "keywords": {
+      "tr": [
+        "windows sürüm",
+        "versiyon",
+        "version",
+        "işletim sistemi"
+      ],
+      "en": [
+        "windows version",
+        "version",
+        "os version",
+        "system version"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "command": "pause",
+    "syntax": "pause",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Batch programının yürütülmesini duraklatır",
+      "en": "Pauses the execution of a batch program"
+    },
+    "examples": [
+      "pause"
+    ],
+    "keywords": {
+      "tr": [
+        "duraklat",
+        "bekle",
+        "tuşa bas",
+        "wait"
+      ],
+      "en": [
+        "pause",
+        "wait",
+        "press any key",
+        "halt"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "command": "exit",
+    "syntax": "exit [/b] [exitCode]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "CMD.EXE programından çıkar",
+      "en": "Exits the CMD.EXE program"
+    },
+    "examples": [
+      "exit",
+      "exit /b 0"
+    ],
+    "keywords": {
+      "tr": [
+        "çıkış",
+        "kapat",
+        "exit",
+        "quit"
+      ],
+      "en": [
+        "exit",
+        "quit",
+        "close",
+        "terminate"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "command": "start",
+    "syntax": "start [\"title\"] [/d path] [/i] [/min] [/max] [/wait] command",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Bir program veya komut çalıştırmak için ayrı bir pencere başlatır",
+      "en": "Starts a separate window to run a program or command"
+    },
+    "examples": [
+      "start notepad.exe",
+      "start https://google.com",
+      "start \"\" \"C:\\Program Files\\App.exe\""
+    ],
+    "keywords": {
+      "tr": [
+        "program başlat",
+        "uygulama aç",
+        "run",
+        "execute"
+      ],
+      "en": [
+        "start program",
+        "open app",
+        "run",
+        "launch"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "command": "assoc",
+    "syntax": "assoc [.ext[=[fileType]]]",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Dosya uzantısı ilişkilendirmelerini görüntüler veya değiştirir",
+      "en": "Displays or modifies file extension associations"
+    },
+    "examples": [
+      "assoc .txt",
+      "assoc .html=htmlfile"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya ilişkilendirme",
+        "uzantı",
+        "default program"
+      ],
+      "en": [
+        "file association",
+        "extension",
+        "default program"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "command": "tree",
+    "syntax": "tree [drive:][path] [/f] [/a]",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Bir sürücü veya yolun dizin yapısını grafik olarak görüntüler",
+      "en": "Graphically displays the directory structure of a drive or path"
+    },
+    "examples": [
+      "tree",
+      "tree /f",
+      "tree C:\\Windows /a"
+    ],
+    "keywords": {
+      "tr": [
+        "dizin ağacı",
+        "klasör yapısı",
+        "tree view",
+        "görsel liste"
+      ],
+      "en": [
+        "directory tree",
+        "folder structure",
+        "tree view",
+        "visual list"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "command": "fc",
+    "syntax": "fc [/a] [/b] [/c] [/l] [/n] [/t] [/w] file1 file2",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "İki dosyayı veya dosya kümesini karşılaştırır",
+      "en": "Compares two files or sets of files"
+    },
+    "examples": [
+      "fc file1.txt file2.txt",
+      "fc /b image1.jpg image2.jpg"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya karşılaştır",
+        "fark bul",
+        "compare",
+        "diff"
+      ],
+      "en": [
+        "compare files",
+        "find differences",
+        "diff",
+        "fc"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "command": "compact",
+    "syntax": "compact [/c | /u] [/s[:dir]] [/a] [/i] [/f] [/q] [filename [...]]",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "NTFS bölümlerindeki dosyaları sıkıştırır veya açar",
+      "en": "Compresses or uncompresses files on NTFS partitions"
+    },
+    "examples": [
+      "compact /c /s:C:\\Data",
+      "compact /u *.txt"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya sıkıştır",
+        "compress",
+        "zip",
+        "yer aç"
+      ],
+      "en": [
+        "compress file",
+        "compress",
+        "zip",
+        "save space"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "command": "chdir",
+    "syntax": "chdir [/d] [drive:][path]",
+    "category": {
+      "tr": "Dizin İşlemleri",
+      "en": "Directory Operations"
+    },
+    "description": {
+      "tr": "Dizin değiştirir (cd ile aynı)",
+      "en": "Changes directory (same as cd)"
+    },
+    "examples": [
+      "chdir C:\\Windows",
+      "chdir .."
+    ],
+    "keywords": {
+      "tr": [
+        "dizin değiştir",
+        "klasör aç"
+      ],
+      "en": [
+        "change directory",
+        "open folder"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "command": "md",
+    "syntax": "md [drive:]path",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Klasör oluşturur (mkdir ile aynı)",
+      "en": "Creates a folder (same as mkdir)"
+    },
+    "examples": [
+      "md NewFolder"
+    ],
+    "keywords": {
+      "tr": [
+        "klasör oluştur",
+        "dizin yarat"
+      ],
+      "en": [
+        "create folder",
+        "make directory"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "command": "rd",
+    "syntax": "rd [/s] [/q] [drive:]path",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Klasör siler (rmdir ile aynı)",
+      "en": "Removes a folder (same as rmdir)"
+    },
+    "examples": [
+      "rd OldFolder",
+      "rd /s /q TempFolder"
+    ],
+    "keywords": {
+      "tr": [
+        "klasör sil",
+        "dizin kaldır"
+      ],
+      "en": [
+        "delete folder",
+        "remove directory"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "command": "erase",
+    "syntax": "erase [/p] [/f] [/s] [/q] names",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Dosya siler (del ile aynı)",
+      "en": "Deletes files (same as del)"
+    },
+    "examples": [
+      "erase oldfile.txt"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya sil",
+        "temizle"
+      ],
+      "en": [
+        "delete file",
+        "erase"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "command": "rename",
+    "syntax": "rename [drive:][path]filename1 filename2",
+    "category": {
+      "tr": "Dosya Yönetimi",
+      "en": "File Management"
+    },
+    "description": {
+      "tr": "Dosya adını değiştirir (ren ile aynı)",
+      "en": "Renames a file (same as ren)"
+    },
+    "examples": [
+      "rename old.txt new.txt"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya adı değiştir",
+        "yeniden adlandır"
+      ],
+      "en": [
+        "rename file",
+        "change name"
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "command": "more",
+    "syntax": "more [/e] [/c] [/p] [/s] [drive:][path]filename",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Sayfalı çıktı gösterir",
+      "en": "Displays output one screen at a time"
+    },
+    "examples": [
+      "more file.txt",
+      "dir | more"
+    ],
+    "keywords": {
+      "tr": [
+        "sayfalı göster",
+        "ekran ekran"
+      ],
+      "en": [
+        "paged output",
+        "screen by screen"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "command": "comp",
+    "syntax": "comp [data1] [data2] [/d] [/a] [/l] [/n=number]",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Binary dosya karşılaştırır",
+      "en": "Compares binary files"
+    },
+    "examples": [
+      "comp file1.bin file2.bin"
+    ],
+    "keywords": {
+      "tr": [
+        "binary karşılaştır",
+        "dosya karşılaştır"
+      ],
+      "en": [
+        "binary compare",
+        "compare files"
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "command": "print",
+    "syntax": "print [/d:device] [drive:][path]filename",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Dosyayı yazıcıya gönderir",
+      "en": "Sends a file to a printer"
+    },
+    "examples": [
+      "print document.txt"
+    ],
+    "keywords": {
+      "tr": [
+        "yazdır",
+        "yazıcı",
+        "print"
+      ],
+      "en": [
+        "print",
+        "printer",
+        "send to printer"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "command": "ftype",
+    "syntax": "ftype [fileType[=[openCommandString]]]",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Dosya türü ilişkisi yönetir",
+      "en": "Manages file type associations"
+    },
+    "examples": [
+      "ftype txtfile"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya türü",
+        "ilişkilendirme"
+      ],
+      "en": [
+        "file type",
+        "association"
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "command": "cipher",
+    "syntax": "cipher [/e | /d] [/s:directory] [pathname]",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "NTFS şifreleme yönetimi",
+      "en": "Manages NTFS encryption"
+    },
+    "examples": [
+      "cipher /e secret",
+      "cipher /d secret"
+    ],
+    "keywords": {
+      "tr": [
+        "şifreleme",
+        "encrypt",
+        "güvenlik"
+      ],
+      "en": [
+        "encryption",
+        "encrypt",
+        "security"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "command": "takeown",
+    "syntax": "takeown [/s computer] [/u user] /f filename",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "Dosya sahipliği alma",
+      "en": "Takes ownership of a file"
+    },
+    "examples": [
+      "takeown /f file.txt"
+    ],
+    "keywords": {
+      "tr": [
+        "sahiplik",
+        "ownership",
+        "izin"
+      ],
+      "en": [
+        "ownership",
+        "take ownership",
+        "permission"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "command": "vol",
+    "syntax": "vol [drive:]",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Disk etiketi ve seri numarasını gösterir",
+      "en": "Displays disk volume label and serial number"
+    },
+    "examples": [
+      "vol",
+      "vol C:"
+    ],
+    "keywords": {
+      "tr": [
+        "disk etiketi",
+        "volume",
+        "seri numara"
+      ],
+      "en": [
+        "disk label",
+        "volume",
+        "serial number"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "command": "label",
+    "syntax": "label [drive:][label]",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Disk etiketi değiştirir",
+      "en": "Changes disk volume label"
+    },
+    "examples": [
+      "label C: MyDisk"
+    ],
+    "keywords": {
+      "tr": [
+        "etiket değiştir",
+        "disk adı"
+      ],
+      "en": [
+        "change label",
+        "disk name"
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "command": "mountvol",
+    "syntax": "mountvol [drive:]path VolumeName",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Volume mount noktası yönetimi",
+      "en": "Manages volume mount points"
+    },
+    "examples": [
+      "mountvol"
+    ],
+    "keywords": {
+      "tr": [
+        "volume",
+        "mount",
+        "bağlama noktası"
+      ],
+      "en": [
+        "volume",
+        "mount",
+        "mount point"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "command": "defrag",
+    "syntax": "defrag <volume> [/a] [/x] [/h]",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Disk birleştirme (defragmentation)",
+      "en": "Defragments disk drives"
+    },
+    "examples": [
+      "defrag C:",
+      "defrag C: /a"
+    ],
+    "keywords": {
+      "tr": [
+        "disk birleştir",
+        "defrag",
+        "optimize"
+      ],
+      "en": [
+        "defragment",
+        "defrag",
+        "optimize"
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "command": "fsutil",
+    "syntax": "fsutil <command>",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Dosya sistemi yardımcı araçları",
+      "en": "File system utility tools"
+    },
+    "examples": [
+      "fsutil volume list",
+      "fsutil fsinfo drives"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya sistemi",
+        "ntfs",
+        "disk araçları"
+      ],
+      "en": [
+        "file system",
+        "ntfs",
+        "disk tools"
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "command": "bcdedit",
+    "syntax": "bcdedit [/command]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Boot yapılandırma düzenleme",
+      "en": "Edits boot configuration"
+    },
+    "examples": [
+      "bcdedit",
+      "bcdedit /enum"
+    ],
+    "keywords": {
+      "tr": [
+        "boot",
+        "önyükleme",
+        "bcd"
+      ],
+      "en": [
+        "boot",
+        "startup",
+        "bcd"
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "command": "bootrec",
+    "syntax": "bootrec [/fixmbr] [/fixboot] [/rebuildbcd]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Boot onarma araçları",
+      "en": "Boot repair tools"
+    },
+    "examples": [
+      "bootrec /fixmbr",
+      "bootrec /rebuildbcd"
+    ],
+    "keywords": {
+      "tr": [
+        "boot onar",
+        "mbr",
+        "önyükleme onar"
+      ],
+      "en": [
+        "boot repair",
+        "mbr",
+        "fix boot"
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "command": "reagentc",
+    "syntax": "reagentc [/enable] [/disable] [/info]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Windows Recovery Environment ayarları",
+      "en": "Windows Recovery Environment settings"
+    },
+    "examples": [
+      "reagentc /info"
+    ],
+    "keywords": {
+      "tr": [
+        "recovery",
+        "kurtarma",
+        "winre"
+      ],
+      "en": [
+        "recovery",
+        "winre",
+        "restore"
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "command": "pathping",
+    "syntax": "pathping [-n] [-h maximum_hops] target",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Gelişmiş route testi ve paket kaybı analizi",
+      "en": "Advanced route test with packet loss analysis"
+    },
+    "examples": [
+      "pathping google.com"
+    ],
+    "keywords": {
+      "tr": [
+        "ağ test",
+        "route",
+        "ping analiz"
+      ],
+      "en": [
+        "network test",
+        "route",
+        "ping analysis"
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "command": "arp",
+    "syntax": "arp [-a] [-d] [-s]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "ARP (Address Resolution Protocol) tablosunu gösterir/düzenler",
+      "en": "Displays/modifies ARP table"
+    },
+    "examples": [
+      "arp -a",
+      "arp -d"
+    ],
+    "keywords": {
+      "tr": [
+        "arp",
+        "mac adres",
+        "ip mac"
+      ],
+      "en": [
+        "arp",
+        "mac address",
+        "ip mac"
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "command": "route",
+    "syntax": "route [print] [add] [delete] [change]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Routing tablosunu yönetir",
+      "en": "Manages routing table"
+    },
+    "examples": [
+      "route print",
+      "route add 192.168.1.0 mask 255.255.255.0 192.168.1.1"
+    ],
+    "keywords": {
+      "tr": [
+        "routing",
+        "yönlendirme",
+        "gateway"
+      ],
+      "en": [
+        "routing",
+        "route",
+        "gateway"
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "command": "nslookup",
+    "syntax": "nslookup [host] [server]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "DNS sorgusu yapar",
+      "en": "Queries DNS servers"
+    },
+    "examples": [
+      "nslookup google.com",
+      "nslookup 8.8.8.8"
+    ],
+    "keywords": {
+      "tr": [
+        "dns",
+        "domain",
+        "ip sorgu"
+      ],
+      "en": [
+        "dns",
+        "domain",
+        "ip query"
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "command": "getmac",
+    "syntax": "getmac [/v] [/fo format]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "MAC adreslerini gösterir",
+      "en": "Displays MAC addresses"
+    },
+    "examples": [
+      "getmac",
+      "getmac /v"
+    ],
+    "keywords": {
+      "tr": [
+        "mac adres",
+        "fiziksel adres",
+        "network card"
+      ],
+      "en": [
+        "mac address",
+        "physical address",
+        "network card"
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "command": "nbtstat",
+    "syntax": "nbtstat [-a RemoteName] [-A IPAddress] [-n]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "NetBIOS over TCP/IP istatistikleri",
+      "en": "NetBIOS over TCP/IP statistics"
+    },
+    "examples": [
+      "nbtstat -n",
+      "nbtstat -a computername"
+    ],
+    "keywords": {
+      "tr": [
+        "netbios",
+        "network",
+        "bilgisayar adı"
+      ],
+      "en": [
+        "netbios",
+        "network",
+        "computer name"
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "command": "net",
+    "syntax": "net [command] [options]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Ağ servis ve kaynak yönetimi",
+      "en": "Network service and resource management"
+    },
+    "examples": [
+      "net help",
+      "net accounts"
+    ],
+    "keywords": {
+      "tr": [
+        "ağ",
+        "network",
+        "servis"
+      ],
+      "en": [
+        "network",
+        "service",
+        "net"
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "command": "net use",
+    "syntax": "net use [drive:] \\\\computer\\share",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Network sürücü bağlama/bağlantı yönetimi",
+      "en": "Maps network drives"
+    },
+    "examples": [
+      "net use Z: \\\\server\\share",
+      "net use /delete Z:"
+    ],
+    "keywords": {
+      "tr": [
+        "network drive",
+        "paylaşım",
+        "sürücü bağla"
+      ],
+      "en": [
+        "network drive",
+        "share",
+        "map drive"
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "command": "net share",
+    "syntax": "net share [sharename=drive:path] [/delete]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Paylaşım yönetimi",
+      "en": "Manages shared resources"
+    },
+    "examples": [
+      "net share",
+      "net share MyShare=C:\\Folder"
+    ],
+    "keywords": {
+      "tr": [
+        "paylaşım",
+        "share",
+        "klasör paylaş"
+      ],
+      "en": [
+        "share",
+        "shared folder",
+        "network share"
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "command": "net view",
+    "syntax": "net view [\\\\computername]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Ağ cihazlarını ve paylaşımları listeler",
+      "en": "Lists network devices and shares"
+    },
+    "examples": [
+      "net view",
+      "net view \\\\server"
+    ],
+    "keywords": {
+      "tr": [
+        "ağ cihazları",
+        "paylaşımlar",
+        "network bilgisayarlar"
+      ],
+      "en": [
+        "network devices",
+        "shares",
+        "network computers"
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "command": "net localgroup",
+    "syntax": "net localgroup [groupname] [/add] [/delete]",
+    "category": {
+      "tr": "Kullanıcı Yönetimi",
+      "en": "User Management"
+    },
+    "description": {
+      "tr": "Yerel grup yönetimi",
+      "en": "Manages local groups"
+    },
+    "examples": [
+      "net localgroup",
+      "net localgroup Administrators"
+    ],
+    "keywords": {
+      "tr": [
+        "grup",
+        "kullanıcı grubu",
+        "administrators"
+      ],
+      "en": [
+        "group",
+        "user group",
+        "administrators"
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "command": "netsh",
+    "syntax": "netsh [context] [command]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Ağ yapılandırma yardımcı aracı",
+      "en": "Network configuration utility"
+    },
+    "examples": [
+      "netsh interface show interface",
+      "netsh wlan show profiles"
+    ],
+    "keywords": {
+      "tr": [
+        "ağ ayarları",
+        "firewall",
+        "wifi"
+      ],
+      "en": [
+        "network settings",
+        "firewall",
+        "wifi"
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "command": "telnet",
+    "syntax": "telnet [host] [port]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Telnet bağlantısı kurar",
+      "en": "Establishes telnet connection"
+    },
+    "examples": [
+      "telnet example.com 80"
+    ],
+    "keywords": {
+      "tr": [
+        "telnet",
+        "uzak bağlantı",
+        "port test"
+      ],
+      "en": [
+        "telnet",
+        "remote connection",
+        "port test"
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "command": "ftp",
+    "syntax": "ftp [host]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "FTP bağlantısı ve dosya transferi",
+      "en": "FTP connection and file transfer"
+    },
+    "examples": [
+      "ftp ftp.example.com"
+    ],
+    "keywords": {
+      "tr": [
+        "ftp",
+        "dosya transferi",
+        "upload download"
+      ],
+      "en": [
+        "ftp",
+        "file transfer",
+        "upload download"
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "command": "tftp",
+    "syntax": "tftp [-i] host [GET | PUT] source [destination]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Trivial FTP (basit FTP) transferi",
+      "en": "Trivial FTP transfer"
+    },
+    "examples": [
+      "tftp -i server GET file.txt"
+    ],
+    "keywords": {
+      "tr": [
+        "tftp",
+        "basit ftp",
+        "dosya al"
+      ],
+      "en": [
+        "tftp",
+        "simple ftp",
+        "get file"
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "command": "curl",
+    "syntax": "curl [options] [URL]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "HTTP/HTTPS istekleri gönderir",
+      "en": "Sends HTTP/HTTPS requests"
+    },
+    "examples": [
+      "curl https://example.com",
+      "curl -O https://example.com/file.zip"
+    ],
+    "keywords": {
+      "tr": [
+        "http",
+        "https",
+        "download",
+        "web request"
+      ],
+      "en": [
+        "http",
+        "https",
+        "download",
+        "web request"
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "command": "bitsadmin",
+    "syntax": "bitsadmin /command",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "Background Intelligent Transfer Service yönetimi",
+      "en": "Manages Background Intelligent Transfer Service"
+    },
+    "examples": [
+      "bitsadmin /list"
+    ],
+    "keywords": {
+      "tr": [
+        "background transfer",
+        "bits",
+        "download"
+      ],
+      "en": [
+        "background transfer",
+        "bits",
+        "download"
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "command": "quser",
+    "syntax": "quser [username] [/server:servername]",
+    "category": {
+      "tr": "Kullanıcı Yönetimi",
+      "en": "User Management"
+    },
+    "description": {
+      "tr": "Oturum açmış kullanıcıları gösterir",
+      "en": "Displays logged-on users"
+    },
+    "examples": [
+      "quser"
+    ],
+    "keywords": {
+      "tr": [
+        "oturum",
+        "kullanıcı listesi",
+        "login"
+      ],
+      "en": [
+        "session",
+        "user list",
+        "login"
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "command": "qwinsta",
+    "syntax": "qwinsta [sessionname | username | sessionid]",
+    "category": {
+      "tr": "Kullanıcı Yönetimi",
+      "en": "User Management"
+    },
+    "description": {
+      "tr": "Terminal Services oturum bilgilerini gösterir",
+      "en": "Displays Terminal Services session information"
+    },
+    "examples": [
+      "qwinsta"
+    ],
+    "keywords": {
+      "tr": [
+        "terminal session",
+        "rdp",
+        "uzak masaüstü"
+      ],
+      "en": [
+        "terminal session",
+        "rdp",
+        "remote desktop"
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "command": "runas",
+    "syntax": "runas /user:username program",
+    "category": {
+      "tr": "Kullanıcı Yönetimi",
+      "en": "User Management"
+    },
+    "description": {
+      "tr": "Farklı kullanıcı olarak program çalıştırır",
+      "en": "Runs program as different user"
+    },
+    "examples": [
+      "runas /user:Administrator cmd"
+    ],
+    "keywords": {
+      "tr": [
+        "farklı kullanıcı",
+        "admin olarak çalıştır",
+        "sudo"
+      ],
+      "en": [
+        "run as",
+        "run as admin",
+        "sudo"
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "command": "logoff",
+    "syntax": "logoff [sessionid] [/server:servername]",
+    "category": {
+      "tr": "Kullanıcı Yönetimi",
+      "en": "User Management"
+    },
+    "description": {
+      "tr": "Oturumu kapatır",
+      "en": "Logs off a session"
+    },
+    "examples": [
+      "logoff"
+    ],
+    "keywords": {
+      "tr": [
+        "oturum kapat",
+        "çıkış",
+        "logout"
+      ],
+      "en": [
+        "log off",
+        "logout",
+        "sign out"
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "command": "gpupdate",
+    "syntax": "gpupdate [/target:{computer | user}] [/force]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Group Policy güncellemesi yapar",
+      "en": "Updates Group Policy"
+    },
+    "examples": [
+      "gpupdate /force"
+    ],
+    "keywords": {
+      "tr": [
+        "group policy",
+        "gpo",
+        "politika güncelle"
+      ],
+      "en": [
+        "group policy",
+        "gpo",
+        "update policy"
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "command": "gpresult",
+    "syntax": "gpresult [/r] [/z] [/h filename]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Group Policy sonuçlarını gösterir",
+      "en": "Displays Group Policy results"
+    },
+    "examples": [
+      "gpresult /r",
+      "gpresult /h report.html"
+    ],
+    "keywords": {
+      "tr": [
+        "gpo sonuç",
+        "politika rapor"
+      ],
+      "en": [
+        "gpo result",
+        "policy report"
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "command": "secedit",
+    "syntax": "secedit [/command]",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "Güvenlik ayarlarını yapılandırır ve analiz eder",
+      "en": "Configures and analyzes security settings"
+    },
+    "examples": [
+      "secedit /export /cfg config.inf"
+    ],
+    "keywords": {
+      "tr": [
+        "güvenlik",
+        "security policy",
+        "audit"
+      ],
+      "en": [
+        "security",
+        "security policy",
+        "audit"
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "command": "auditpol",
+    "syntax": "auditpol [/command]",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "Audit policy yönetimi",
+      "en": "Manages audit policy"
+    },
+    "examples": [
+      "auditpol /get /category:*"
+    ],
+    "keywords": {
+      "tr": [
+        "audit",
+        "denetim",
+        "log policy"
+      ],
+      "en": [
+        "audit",
+        "auditing",
+        "log policy"
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "command": "cacls",
+    "syntax": "cacls filename [/e] [/p user:permission]",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "Dosya erişim izinlerini gösterir/değiştirir",
+      "en": "Displays/modifies file access permissions"
+    },
+    "examples": [
+      "cacls file.txt"
+    ],
+    "keywords": {
+      "tr": [
+        "izin",
+        "permission",
+        "acl"
+      ],
+      "en": [
+        "permission",
+        "acl",
+        "access control"
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "command": "icacls",
+    "syntax": "icacls filename [/grant user:permission]",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "Gelişmiş dosya izin yönetimi",
+      "en": "Advanced file permission management"
+    },
+    "examples": [
+      "icacls file.txt",
+      "icacls folder /grant user:(OI)(CI)F"
+    ],
+    "keywords": {
+      "tr": [
+        "gelişmiş izin",
+        "acl",
+        "permission"
+      ],
+      "en": [
+        "advanced permission",
+        "acl",
+        "permission"
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "command": "klist",
+    "syntax": "klist [tickets | tgt | purge]",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "Kerberos ticket bilgilerini gösterir",
+      "en": "Displays Kerberos ticket information"
+    },
+    "examples": [
+      "klist",
+      "klist purge"
+    ],
+    "keywords": {
+      "tr": [
+        "kerberos",
+        "ticket",
+        "authentication"
+      ],
+      "en": [
+        "kerberos",
+        "ticket",
+        "authentication"
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "command": "cmdkey",
+    "syntax": "cmdkey [/add | /delete | /list]",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "Credential (kimlik bilgisi) yönetimi",
+      "en": "Manages stored credentials"
+    },
+    "examples": [
+      "cmdkey /list",
+      "cmdkey /add:server /user:username /pass:password"
+    ],
+    "keywords": {
+      "tr": [
+        "credential",
+        "kimlik bilgisi",
+        "şifre"
+      ],
+      "en": [
+        "credential",
+        "password",
+        "stored password"
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "command": "setx",
+    "syntax": "setx variable value [/m]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Kalıcı ortam değişkeni oluşturur",
+      "en": "Creates persistent environment variables"
+    },
+    "examples": [
+      "setx PATH \"%PATH%;C:\\NewFolder\"",
+      "setx MYVAR myvalue /m"
+    ],
+    "keywords": {
+      "tr": [
+        "ortam değişkeni",
+        "path",
+        "environment"
+      ],
+      "en": [
+        "environment variable",
+        "path",
+        "environment"
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "command": "sc",
+    "syntax": "sc [command] [service_name]",
+    "category": {
+      "tr": "Servis Yönetimi",
+      "en": "Service Management"
+    },
+    "description": {
+      "tr": "Windows servis kontrolü ve yönetimi",
+      "en": "Windows service control and management"
+    },
+    "examples": [
+      "sc query",
+      "sc start servicename",
+      "sc stop servicename"
+    ],
+    "keywords": {
+      "tr": [
+        "servis",
+        "service",
+        "windows service"
+      ],
+      "en": [
+        "service",
+        "windows service",
+        "daemon"
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "command": "schtasks",
+    "syntax": "schtasks /create /tn taskname /tr program /sc schedule",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Görev zamanlayıcı yönetimi",
+      "en": "Manages scheduled tasks"
+    },
+    "examples": [
+      "schtasks /query",
+      "schtasks /create /tn MyTask /tr notepad.exe /sc daily"
+    ],
+    "keywords": {
+      "tr": [
+        "görev zamanlayıcı",
+        "task scheduler",
+        "zamanlanmış görev"
+      ],
+      "en": [
+        "task scheduler",
+        "scheduled task",
+        "cron"
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "command": "at",
+    "syntax": "at [\\\\computername] time [/interactive] command",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Eski görev zamanlayıcı (deprecated)",
+      "en": "Legacy task scheduler (deprecated)"
+    },
+    "examples": [
+      "at 22:00 notepad.exe"
+    ],
+    "keywords": {
+      "tr": [
+        "eski scheduler",
+        "zamanlı görev"
+      ],
+      "en": [
+        "legacy scheduler",
+        "timed task"
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "command": "driverquery",
+    "syntax": "driverquery [/v] [/fo format]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Yüklü sürücüleri listeler",
+      "en": "Lists installed drivers"
+    },
+    "examples": [
+      "driverquery",
+      "driverquery /v"
+    ],
+    "keywords": {
+      "tr": [
+        "driver",
+        "sürücü",
+        "device driver"
+      ],
+      "en": [
+        "driver",
+        "device driver",
+        "kernel driver"
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "command": "msiexec",
+    "syntax": "msiexec /i package.msi [/quiet]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "MSI paket yükleme ve yönetimi",
+      "en": "MSI package installation and management"
+    },
+    "examples": [
+      "msiexec /i setup.msi",
+      "msiexec /x {GUID}"
+    ],
+    "keywords": {
+      "tr": [
+        "msi",
+        "yükleme",
+        "installer",
+        "setup"
+      ],
+      "en": [
+        "msi",
+        "installer",
+        "install",
+        "setup"
+      ]
+    }
+  },
+  {
+    "id": 105,
+    "command": "control",
+    "syntax": "control [item]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Control Panel açar",
+      "en": "Opens Control Panel"
+    },
+    "examples": [
+      "control",
+      "control system",
+      "control userpasswords2"
+    ],
+    "keywords": {
+      "tr": [
+        "kontrol paneli",
+        "ayarlar",
+        "settings"
+      ],
+      "en": [
+        "control panel",
+        "settings",
+        "preferences"
+      ]
+    }
+  },
+  {
+    "id": 106,
+    "command": "reg",
+    "syntax": "reg [operation] [keyname]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Registry komut satırı yönetimi",
+      "en": "Registry command-line management"
+    },
+    "examples": [
+      "reg query HKLM\\Software",
+      "reg add HKCU\\Software\\Test /v Value /d Data"
+    ],
+    "keywords": {
+      "tr": [
+        "registry",
+        "kayıt defteri",
+        "regedit"
+      ],
+      "en": [
+        "registry",
+        "regedit",
+        "reg"
+      ]
+    }
+  },
+  {
+    "id": 107,
+    "command": "regedit",
+    "syntax": "regedit [/s filename]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Registry Editor GUI'sini açar",
+      "en": "Opens Registry Editor GUI"
+    },
+    "examples": [
+      "regedit",
+      "regedit /s backup.reg"
+    ],
+    "keywords": {
+      "tr": [
+        "registry editor",
+        "kayıt defteri düzenleyici"
+      ],
+      "en": [
+        "registry editor",
+        "regedit"
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "command": "perfmon",
+    "syntax": "perfmon [/res | /report]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Performans monitörünü açar",
+      "en": "Opens Performance Monitor"
+    },
+    "examples": [
+      "perfmon",
+      "perfmon /res"
+    ],
+    "keywords": {
+      "tr": [
+        "performans",
+        "performance",
+        "sistem izleme"
+      ],
+      "en": [
+        "performance",
+        "monitoring",
+        "system monitor"
+      ]
+    }
+  },
+  {
+    "id": 109,
+    "command": "eventvwr",
+    "syntax": "eventvwr [/s:computer]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Event Viewer (Olay Görüntüleyici) açar",
+      "en": "Opens Event Viewer"
+    },
+    "examples": [
+      "eventvwr"
+    ],
+    "keywords": {
+      "tr": [
+        "olay görüntüleyici",
+        "log",
+        "event log"
+      ],
+      "en": [
+        "event viewer",
+        "log",
+        "event log"
+      ]
+    }
+  },
+  {
+    "id": 110,
+    "command": "services.msc",
+    "syntax": "services.msc",
+    "category": {
+      "tr": "Servis Yönetimi",
+      "en": "Service Management"
+    },
+    "description": {
+      "tr": "Services yönetim konsolunu açar",
+      "en": "Opens Services management console"
+    },
+    "examples": [
+      "services.msc"
+    ],
+    "keywords": {
+      "tr": [
+        "servis yönetimi",
+        "windows servisleri"
+      ],
+      "en": [
+        "service management",
+        "windows services"
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "command": "devmgmt.msc",
+    "syntax": "devmgmt.msc",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Device Manager (Aygıt Yöneticisi) açar",
+      "en": "Opens Device Manager"
+    },
+    "examples": [
+      "devmgmt.msc"
+    ],
+    "keywords": {
+      "tr": [
+        "aygıt yöneticisi",
+        "device manager",
+        "donanım"
+      ],
+      "en": [
+        "device manager",
+        "hardware",
+        "devices"
+      ]
+    }
+  },
+  {
+    "id": 112,
+    "command": "lusrmgr.msc",
+    "syntax": "lusrmgr.msc",
+    "category": {
+      "tr": "Kullanıcı Yönetimi",
+      "en": "User Management"
+    },
+    "description": {
+      "tr": "Local Users and Groups yönetimini açar",
+      "en": "Opens Local Users and Groups management"
+    },
+    "examples": [
+      "lusrmgr.msc"
+    ],
+    "keywords": {
+      "tr": [
+        "kullanıcı yönetimi",
+        "grup yönetimi",
+        "local users"
+      ],
+      "en": [
+        "user management",
+        "group management",
+        "local users"
+      ]
+    }
+  },
+  {
+    "id": 113,
+    "command": "taskmgr",
+    "syntax": "taskmgr",
+    "category": {
+      "tr": "Süreç Yönetimi",
+      "en": "Process Management"
+    },
+    "description": {
+      "tr": "Task Manager (Görev Yöneticisi) açar",
+      "en": "Opens Task Manager"
+    },
+    "examples": [
+      "taskmgr"
+    ],
+    "keywords": {
+      "tr": [
+        "görev yöneticisi",
+        "task manager",
+        "işlem yönetici"
+      ],
+      "en": [
+        "task manager",
+        "process manager",
+        "taskmgr"
+      ]
+    }
+  },
+  {
+    "id": 114,
+    "command": "resmon",
+    "syntax": "resmon",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Resource Monitor (Kaynak İzleyici) açar",
+      "en": "Opens Resource Monitor"
+    },
+    "examples": [
+      "resmon"
+    ],
+    "keywords": {
+      "tr": [
+        "kaynak izleyici",
+        "resource monitor",
+        "sistem kaynakları"
+      ],
+      "en": [
+        "resource monitor",
+        "system resources",
+        "resmon"
+      ]
+    }
+  },
+  {
+    "id": 115,
+    "command": "logman",
+    "syntax": "logman [create | start | stop | delete] [counter_name]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Performance log yönetimi",
+      "en": "Manages performance logs"
+    },
+    "examples": [
+      "logman query"
+    ],
+    "keywords": {
+      "tr": [
+        "performans log",
+        "log yönetimi"
+      ],
+      "en": [
+        "performance log",
+        "log management"
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "command": "wevtutil",
+    "syntax": "wevtutil [command]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Event log komut satırı yönetimi",
+      "en": "Event log command-line management"
+    },
+    "examples": [
+      "wevtutil qe System /c:10 /f:text"
+    ],
+    "keywords": {
+      "tr": [
+        "event log",
+        "olay log",
+        "windows log"
+      ],
+      "en": [
+        "event log",
+        "windows log",
+        "event"
+      ]
+    }
+  },
+  {
+    "id": 117,
+    "command": "timeout",
+    "syntax": "timeout /t seconds [/nobreak]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Belirtilen süre bekler",
+      "en": "Waits for specified time"
+    },
+    "examples": [
+      "timeout /t 10",
+      "timeout /t 5 /nobreak"
+    ],
+    "keywords": {
+      "tr": [
+        "bekle",
+        "wait",
+        "sleep",
+        "delay"
+      ],
+      "en": [
+        "wait",
+        "sleep",
+        "delay",
+        "pause"
+      ]
+    }
+  },
+  {
+    "id": 118,
+    "command": "call",
+    "syntax": "call [drive:][path]filename [parameters]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Batch dosyasından başka batch çağırır",
+      "en": "Calls another batch file from a batch"
+    },
+    "examples": [
+      "call script.bat",
+      "call :label"
+    ],
+    "keywords": {
+      "tr": [
+        "batch çağır",
+        "script çalıştır"
+      ],
+      "en": [
+        "call batch",
+        "run script"
+      ]
+    }
+  },
+  {
+    "id": 119,
+    "command": "prompt",
+    "syntax": "prompt [text]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "CMD prompt görünümünü değiştirir",
+      "en": "Changes CMD prompt appearance"
+    },
+    "examples": [
+      "prompt $P$G",
+      "prompt MyPrompt$G"
+    ],
+    "keywords": {
+      "tr": [
+        "prompt değiştir",
+        "komut istemi"
+      ],
+      "en": [
+        "change prompt",
+        "command prompt"
+      ]
+    }
+  },
+  {
+    "id": 120,
+    "command": "subst",
+    "syntax": "subst [drive:] [path] [/d]",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Sanal sürücü oluşturur",
+      "en": "Creates virtual drive"
+    },
+    "examples": [
+      "subst Z: C:\\LongPath",
+      "subst Z: /d"
+    ],
+    "keywords": {
+      "tr": [
+        "sanal sürücü",
+        "virtual drive",
+        "drive mapping"
+      ],
+      "en": [
+        "virtual drive",
+        "drive mapping",
+        "subst"
+      ]
+    }
+  },
+  {
+    "id": 121,
+    "command": "doskey",
+    "syntax": "doskey [/macros | /history]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Komut geçmişi ve makro yönetimi",
+      "en": "Command history and macro management"
+    },
+    "examples": [
+      "doskey /history",
+      "doskey ll=dir /w"
+    ],
+    "keywords": {
+      "tr": [
+        "komut geçmişi",
+        "history",
+        "makro"
+      ],
+      "en": [
+        "command history",
+        "history",
+        "macro"
+      ]
+    }
+  },
+  {
+    "id": 122,
+    "command": "clip",
+    "syntax": "command | clip",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Çıktıyı clipboard'a kopyalar",
+      "en": "Copies output to clipboard"
+    },
+    "examples": [
+      "dir | clip",
+      "echo Hello | clip"
+    ],
+    "keywords": {
+      "tr": [
+        "clipboard",
+        "kopyala",
+        "panoya kopyala"
+      ],
+      "en": [
+        "clipboard",
+        "copy",
+        "copy to clipboard"
+      ]
+    }
+  },
+  {
+    "id": 123,
+    "command": "expand",
+    "syntax": "expand source [destination]",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Sıkıştırılmış dosyaları açar (CAB)",
+      "en": "Expands compressed files (CAB)"
+    },
+    "examples": [
+      "expand archive.cab -F:* C:\\Dest"
+    ],
+    "keywords": {
+      "tr": [
+        "cab aç",
+        "extract",
+        "sıkıştırma aç"
+      ],
+      "en": [
+        "extract cab",
+        "expand",
+        "decompress"
+      ]
+    }
+  },
+  {
+    "id": 124,
+    "command": "makecab",
+    "syntax": "makecab [source] [destination.cab]",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "CAB arşivi oluşturur",
+      "en": "Creates CAB archive"
+    },
+    "examples": [
+      "makecab file.txt archive.cab"
+    ],
+    "keywords": {
+      "tr": [
+        "cab oluştur",
+        "compress",
+        "arşiv"
+      ],
+      "en": [
+        "create cab",
+        "compress",
+        "archive"
+      ]
+    }
+  },
+  {
+    "id": 125,
+    "command": "openfiles",
+    "syntax": "openfiles [/query | /disconnect]",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Açık dosyaları listeler/kapatır",
+      "en": "Lists/closes open files"
+    },
+    "examples": [
+      "openfiles /query"
+    ],
+    "keywords": {
+      "tr": [
+        "açık dosya",
+        "open file",
+        "dosya kilidi"
+      ],
+      "en": [
+        "open file",
+        "file lock",
+        "opened files"
+      ]
+    }
+  },
+  {
+    "id": 126,
+    "command": "tzutil",
+    "syntax": "tzutil [/g | /s TimeZoneID]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Saat dilimi yönetimi",
+      "en": "Manages time zone"
+    },
+    "examples": [
+      "tzutil /g",
+      "tzutil /s \"Turkey Standard Time\""
+    ],
+    "keywords": {
+      "tr": [
+        "saat dilimi",
+        "timezone",
+        "zaman dilimi"
+      ],
+      "en": [
+        "timezone",
+        "time zone",
+        "tz"
+      ]
+    }
+  },
+  {
+    "id": 127,
+    "command": "w32tm",
+    "syntax": "w32tm [/query | /resync]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Windows Time Service yönetimi",
+      "en": "Manages Windows Time Service"
+    },
+    "examples": [
+      "w32tm /query /status",
+      "w32tm /resync"
+    ],
+    "keywords": {
+      "tr": [
+        "zaman senkronizasyon",
+        "ntp",
+        "saat ayarı"
+      ],
+      "en": [
+        "time sync",
+        "ntp",
+        "time service"
+      ]
+    }
+  },
+  {
+    "id": 128,
+    "command": "certutil",
+    "syntax": "certutil [options]",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "Sertifika yönetim araçları",
+      "en": "Certificate management tools"
+    },
+    "examples": [
+      "certutil -hashfile file.exe MD5",
+      "certutil -store My"
+    ],
+    "keywords": {
+      "tr": [
+        "sertifika",
+        "certificate",
+        "hash",
+        "ssl"
+      ],
+      "en": [
+        "certificate",
+        "cert",
+        "hash",
+        "ssl"
+      ]
+    }
+  },
+  {
+    "id": 129,
+    "command": "choice",
+    "syntax": "choice [/c choices] [/m text]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Kullanıcıdan seçim yaptırır",
+      "en": "Prompts user for choice"
+    },
+    "examples": [
+      "choice /c YN /m \"Devam?\"",
+      "choice /c 123 /m \"Seçim\""
+    ],
+    "keywords": {
+      "tr": [
+        "seçim",
+        "input",
+        "kullanıcı girişi"
+      ],
+      "en": [
+        "choice",
+        "input",
+        "user input"
+      ]
+    }
+  },
+  {
+    "id": 130,
+    "command": "for",
+    "syntax": "for %%variable in (set) do command",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Döngü komutu",
+      "en": "Loop command"
+    },
+    "examples": [
+      "for %i in (*.txt) do echo %i"
+    ],
+    "keywords": {
+      "tr": [
+        "döngü",
+        "loop",
+        "iterasyon"
+      ],
+      "en": [
+        "loop",
+        "iteration",
+        "for loop"
+      ]
+    }
+  },
+  {
+    "id": 131,
+    "command": "if",
+    "syntax": "if [condition] command",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Koşul kontrolü",
+      "en": "Conditional execution"
+    },
+    "examples": [
+      "if exist file.txt echo Found",
+      "if %var%==value echo Match"
+    ],
+    "keywords": {
+      "tr": [
+        "koşul",
+        "condition",
+        "if else"
+      ],
+      "en": [
+        "condition",
+        "if",
+        "conditional"
+      ]
+    }
+  },
+  {
+    "id": 132,
+    "command": "goto",
+    "syntax": "goto label",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Batch içinde label'a atlar",
+      "en": "Jumps to label in batch"
+    },
+    "examples": [
+      "goto :END",
+      ":END"
+    ],
+    "keywords": {
+      "tr": [
+        "atlama",
+        "jump",
+        "label"
+      ],
+      "en": [
+        "jump",
+        "goto",
+        "label"
+      ]
+    }
+  },
+  {
+    "id": 133,
+    "command": "shift",
+    "syntax": "shift [/n]",
+    "category": {
+      "tr": "Temel Komutlar",
+      "en": "Basic Commands"
+    },
+    "description": {
+      "tr": "Batch parametrelerini kaydırır",
+      "en": "Shifts batch parameters"
+    },
+    "examples": [
+      "shift"
+    ],
+    "keywords": {
+      "tr": [
+        "parametre",
+        "batch parametre"
+      ],
+      "en": [
+        "parameter",
+        "batch parameter"
+      ]
+    }
+  },
+  {
+    "id": 134,
+    "command": "pushd",
+    "syntax": "pushd [path]",
+    "category": {
+      "tr": "Dizin İşlemleri",
+      "en": "Directory Operations"
+    },
+    "description": {
+      "tr": "Mevcut dizini stack'e kaydeder",
+      "en": "Saves current directory to stack"
+    },
+    "examples": [
+      "pushd C:\\Windows"
+    ],
+    "keywords": {
+      "tr": [
+        "dizin stack",
+        "directory stack"
+      ],
+      "en": [
+        "directory stack",
+        "pushd"
+      ]
+    }
+  },
+  {
+    "id": 135,
+    "command": "popd",
+    "syntax": "popd",
+    "category": {
+      "tr": "Dizin İşlemleri",
+      "en": "Directory Operations"
+    },
+    "description": {
+      "tr": "Stack'ten dizini geri yükler",
+      "en": "Restores directory from stack"
+    },
+    "examples": [
+      "popd"
+    ],
+    "keywords": {
+      "tr": [
+        "dizin geri",
+        "directory pop"
+      ],
+      "en": [
+        "directory pop",
+        "popd"
+      ]
+    }
+  },
+  {
+    "id": 136,
+    "command": "where",
+    "syntax": "where [/r dir] pattern",
+    "category": {
+      "tr": "Arama",
+      "en": "Search"
+    },
+    "description": {
+      "tr": "Dosya veya komut yolunu bulur",
+      "en": "Locates files or commands"
+    },
+    "examples": [
+      "where notepad.exe",
+      "where /r C:\\ *.dll"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya bul",
+        "komut yolu",
+        "which"
+      ],
+      "en": [
+        "find file",
+        "command path",
+        "which"
+      ]
+    }
+  },
+  {
+    "id": 137,
+    "command": "replace",
+    "syntax": "replace [source] [destination] [/a] [/p] [/r] [/w]",
+    "category": {
+      "tr": "Dosya İşlemleri",
+      "en": "File Operations"
+    },
+    "description": {
+      "tr": "Dosyaları değiştirir",
+      "en": "Replaces files"
+    },
+    "examples": [
+      "replace newfile.txt C:\\Folder"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya değiştir",
+        "replace"
+      ],
+      "en": [
+        "replace file",
+        "replace"
+      ]
+    }
+  },
+  {
+    "id": 138,
+    "command": "recover",
+    "syntax": "recover [drive:][path]filename",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Bozuk dosyayı kurtarmaya çalışır",
+      "en": "Attempts to recover damaged file"
+    },
+    "examples": [
+      "recover C:\\file.txt"
+    ],
+    "keywords": {
+      "tr": [
+        "dosya kurtar",
+        "recover",
+        "bozuk dosya"
+      ],
+      "en": [
+        "recover file",
+        "damaged file",
+        "recover"
+      ]
+    }
+  },
+  {
+    "id": 139,
+    "command": "verify",
+    "syntax": "verify [on | off]",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Dosya yazma doğrulaması açar/kapatır",
+      "en": "Enables/disables file write verification"
+    },
+    "examples": [
+      "verify on",
+      "verify"
+    ],
+    "keywords": {
+      "tr": [
+        "doğrulama",
+        "verify",
+        "yazma kontrolü"
+      ],
+      "en": [
+        "verify",
+        "verification",
+        "write check"
+      ]
+    }
+  },
+  {
+    "id": 140,
+    "command": "path",
+    "syntax": "path [[drive:]path[;...]]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "PATH ortam değişkenini gösterir/ayarlar",
+      "en": "Displays/sets PATH environment variable"
+    },
+    "examples": [
+      "path",
+      "path C:\\Windows;C:\\Windows\\System32"
+    ],
+    "keywords": {
+      "tr": [
+        "path",
+        "yol",
+        "ortam değişkeni"
+      ],
+      "en": [
+        "path",
+        "environment path",
+        "env"
+      ]
+    }
+  },
+  {
+    "id": 141,
+    "command": "break",
+    "syntax": "break [on | off]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Ctrl+C kontrolünü açar/kapatır",
+      "en": "Enables/disables Ctrl+C checking"
+    },
+    "examples": [
+      "break on"
+    ],
+    "keywords": {
+      "tr": [
+        "ctrl c",
+        "break",
+        "kesme"
+      ],
+      "en": [
+        "ctrl c",
+        "break",
+        "interrupt"
+      ]
+    }
+  },
+  {
+    "id": 142,
+    "command": "mode",
+    "syntax": "mode [device] [options]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Sistem cihazlarını yapılandırır",
+      "en": "Configures system devices"
+    },
+    "examples": [
+      "mode con: cols=120 lines=30",
+      "mode com1: baud=9600"
+    ],
+    "keywords": {
+      "tr": [
+        "cihaz ayarı",
+        "ekran boyutu",
+        "com port"
+      ],
+      "en": [
+        "device config",
+        "screen size",
+        "com port"
+      ]
+    }
+  },
+  {
+    "id": 143,
+    "command": "cleanmgr",
+    "syntax": "cleanmgr [/d drive:]",
+    "category": {
+      "tr": "Disk Yönetimi",
+      "en": "Disk Management"
+    },
+    "description": {
+      "tr": "Disk temizleme aracını açar",
+      "en": "Opens Disk Cleanup utility"
+    },
+    "examples": [
+      "cleanmgr",
+      "cleanmgr /d C:"
+    ],
+    "keywords": {
+      "tr": [
+        "disk temizle",
+        "yer aç",
+        "temp sil"
+      ],
+      "en": [
+        "disk cleanup",
+        "free space",
+        "clean temp"
+      ]
+    }
+  },
+  {
+    "id": 144,
+    "command": "vssadmin",
+    "syntax": "vssadmin [command]",
+    "category": {
+      "tr": "Yedekleme",
+      "en": "Backup"
+    },
+    "description": {
+      "tr": "Volume Shadow Copy yönetimi",
+      "en": "Manages Volume Shadow Copy"
+    },
+    "examples": [
+      "vssadmin list shadows",
+      "vssadmin list writers"
+    ],
+    "keywords": {
+      "tr": [
+        "shadow copy",
+        "gölge kopya",
+        "snapshot"
+      ],
+      "en": [
+        "shadow copy",
+        "snapshot",
+        "vss"
+      ]
+    }
+  },
+  {
+    "id": 145,
+    "command": "wbadmin",
+    "syntax": "wbadmin [command]",
+    "category": {
+      "tr": "Yedekleme",
+      "en": "Backup"
+    },
+    "description": {
+      "tr": "Windows Backup yönetimi",
+      "en": "Manages Windows Backup"
+    },
+    "examples": [
+      "wbadmin get versions",
+      "wbadmin start backup"
+    ],
+    "keywords": {
+      "tr": [
+        "yedekleme",
+        "backup",
+        "windows backup"
+      ],
+      "en": [
+        "backup",
+        "windows backup",
+        "wbadmin"
+      ]
+    }
+  },
+  {
+    "id": 146,
+    "command": "manage-bde",
+    "syntax": "manage-bde [command] [drive:]",
+    "category": {
+      "tr": "Güvenlik",
+      "en": "Security"
+    },
+    "description": {
+      "tr": "BitLocker şifreleme yönetimi",
+      "en": "Manages BitLocker encryption"
+    },
+    "examples": [
+      "manage-bde -status",
+      "manage-bde -on C:"
+    ],
+    "keywords": {
+      "tr": [
+        "bitlocker",
+        "şifreleme",
+        "disk şifreleme"
+      ],
+      "en": [
+        "bitlocker",
+        "encryption",
+        "disk encryption"
+      ]
+    }
+  },
+  {
+    "id": 147,
+    "command": "rasdial",
+    "syntax": "rasdial [entryname] [username] [password]",
+    "category": {
+      "tr": "Ağ",
+      "en": "Network"
+    },
+    "description": {
+      "tr": "VPN bağlantısı yapar",
+      "en": "Connects to VPN"
+    },
+    "examples": [
+      "rasdial MyVPN",
+      "rasdial MyVPN /disconnect"
+    ],
+    "keywords": {
+      "tr": [
+        "vpn",
+        "dial",
+        "uzak bağlantı"
+      ],
+      "en": [
+        "vpn",
+        "dial",
+        "remote connection"
+      ]
+    }
+  },
+  {
+    "id": 148,
+    "command": "procdump",
+    "syntax": "procdump [-ma] process_name_or_pid",
+    "category": {
+      "tr": "Süreç Yönetimi",
+      "en": "Process Management"
+    },
+    "description": {
+      "tr": "Process dump (bellek dökümü) alır",
+      "en": "Creates process dump"
+    },
+    "examples": [
+      "procdump -ma notepad.exe"
+    ],
+    "keywords": {
+      "tr": [
+        "process dump",
+        "bellek dökümü",
+        "crash dump"
+      ],
+      "en": [
+        "process dump",
+        "memory dump",
+        "crash dump"
+      ]
+    }
+  },
+  {
+    "id": 149,
+    "command": "diskshadow",
+    "syntax": "diskshadow",
+    "category": {
+      "tr": "Yedekleme",
+      "en": "Backup"
+    },
+    "description": {
+      "tr": "Shadow copy scriptleri çalıştırır",
+      "en": "Runs shadow copy scripts"
+    },
+    "examples": [
+      "diskshadow"
+    ],
+    "keywords": {
+      "tr": [
+        "shadow copy",
+        "snapshot",
+        "disk snapshot"
+      ],
+      "en": [
+        "shadow copy",
+        "snapshot",
+        "disk snapshot"
+      ]
+    }
+  },
+  {
+    "id": 150,
+    "command": "typeperf",
+    "syntax": "typeperf [counter_path] [options]",
+    "category": {
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "description": {
+      "tr": "Performans sayaçlarını ölçer ve gösterir",
+      "en": "Displays performance counter data"
+    },
+    "examples": [
+      "typeperf \"\\Processor(_Total)\\% Processor Time\""
+    ],
+    "keywords": {
+      "tr": [
+        "performans",
+        "counter",
+        "ölçüm"
+      ],
+      "en": [
+        "performance",
+        "counter",
+        "measurement"
+      ]
+    }
+  }
+]

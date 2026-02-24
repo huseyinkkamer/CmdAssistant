@@ -4,7 +4,7 @@ Profesyonel dark temalı, yapay zeka destekli CMD komut asistanı. Tüm Windows 
 
 ## Özellikler ✨
 
-- **50+ CMD Komutu**: Tüm önemli Windows CMD komutları
+- **150+ CMD Komutu**: Tüm önemli Windows CMD komutları
 - **Çok Dilli Destek**: Türkçe ve İngilizce arayüz
 - **🤖 Gelişmiş Yapay Zeka Asistan**: 
   - Akıllı intent detection (niyetini anlar)
